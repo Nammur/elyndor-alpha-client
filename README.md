@@ -25,8 +25,8 @@ Nao e necessario instalar Unreal Engine, MySQL, .NET ou programa de tunel/VPN: o
 
 | Servico | Endereco |
 |---|---|
-| Mundo | `mcgraw-seating.tun.ply.gg:46129` (UDP) |
-| Login | `https://elyndor-linux.tailba4875.ts.net` (TCP, TLS com certificado fixado) |
+| Mundo | `dedication-manages.tun.ply.gg:57687` (UDP) |
+| Login | `https://nammur-nitro-an515-55.tailba4875.ts.net` (TCP, TLS com certificado fixado) |
 
 As conexoes sao somente de saida. Os jogadores nao precisam abrir portas no roteador.
 

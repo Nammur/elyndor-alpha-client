@@ -1,7 +1,5 @@
 {
-  "Url": "https://elyndor-linux.tailba4875.ts.net",
-  "CertificateSha256": "6A880E02A08F3631CD94B6C82AC60DF3E312EC3402C5E01A3F850E917EF21609",
-  "GameServer": "mcgraw-seating.tun.ply.gg:46129",
-  "DirectGameServer": "elyndorserver.duckdns.org:7777",
-  "DirectProbePort": 17891
+  "Url": "https://45.135.225.186:17890",
+  "CertificateSha256": "7B944E3BFD422E258CD7A3ACE4E050F031F5E500AD6DE748EFBEE70156DB0451",
+  "GameServer": "45.135.225.186:7777"
 }
